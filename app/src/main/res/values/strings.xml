@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Smart Share LAN</string>
+
+    <!-- Navigation -->
+    <string name="nav_share">Share</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_nearby">Nearby</string>
+
+    <!-- Gallery & streaming -->
+    <string name="gallery_filter_all">All</string>
+    <string name="gallery_filter_photos">Photos</string>
+    <string name="gallery_filter_videos">Videos</string>
+    <string name="gallery_filter_audio">Audio</string>
+    <string name="gallery_add_media">Add Media</string>
+    <string name="gallery_empty_title">No media yet</string>
+    <string name="gallery_empty_subtitle">Add photos, videos, or audio files to browse them here and stream over your local Wi-Fi with full scrubbing support.</string>
+    <string name="gallery_stream_live">LAN Stream Ready</string>
+    <string name="gallery_stream_local">Local Preview</string>
+    <string name="action_copy_stream_url">Copy Stream URL</string>
+    <string name="msg_stream_url_copied">Stream URL copied</string>
+    <string name="gallery_source_shared">Shared</string>
+    <string name="gallery_source_received">Received</string>
+    <string name="cd_media_thumbnail">Media preview thumbnail</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_reset_zoom">Reset zoom</string>
+
+    <!-- Server hero & actions -->
+    <string name="server_status_live">Live on LAN</string>
+    <string name="server_status_stopped">Server paused</string>
+    <string name="server_status_starting">Starting server…</string>
+    <string name="server_status_offline">Connect to Wi-Fi or Hotspot</string>
+    <string name="server_open_instruction">Open this address in any browser on the same Wi-Fi</string>
+    <string name="server_paused_instruction">Turn on the server to share files and notes over your local network</string>
+    <string name="server_offline_instruction">No local Wi-Fi network detected. Join a Wi-Fi network or enable Mobile Hotspot to start sharing.</string>
+    <string name="action_copy_url">Copy URL</string>
+    <string name="action_share_url">Share link</string>
+    <string name="action_show_qr">QR Code</string>
+    <string name="action_hide_qr">Hide QR</string>
+    <string name="action_expand_qr">Fullscreen QR</string>
+    <string name="action_pick_files">Pick Files</string>
+    <string name="action_pick_photos">Photos &amp; Video</string>
+    <string name="action_new_note">Send Note</string>
+    <string name="action_clear_all">Clear all</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_open">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_send">Send</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Share screen sections -->
+    <string name="section_shared_queue">Shared queue</string>
+    <string name="empty_queue_title">Nothing queued yet</string>
+    <string name="empty_queue_subtitle">Pick documents, APKs, videos, or photos. Any device on your Wi-Fi can download them immediately without installing an app.</string>
+    <string name="pin_badge_label">PIN %1$s</string>
+    <string name="qr_dialog_title">Scan to connect</string>
+    <string name="qr_dialog_subtitle">Point a phone or tablet camera to open the web portal</string>
+    <string name="stats_files_count">%1$d shared</string>
+    <string name="stats_downloads_count">%1$d downloads</string>
+
+    <!-- Inbox & Log screen -->
+    <string name="tab_notes">Notes</string>
+    <string name="tab_received">Received</string>
+    <string name="tab_history">History</string>
+    <string name="note_input_hint">Share text, links, or commands on LAN…</string>
+    <string name="empty_notes_title">No LAN notes yet</string>
+    <string name="empty_notes_subtitle">Drop a link or message here, or send one from a connected browser.</string>
+    <string name="empty_received_title">No received files</string>
+    <string name="empty_received_subtitle">Files uploaded from your PC or tablet browser will appear safely right here.</string>
+    <string name="empty_history_title">Transfer log is empty</string>
+    <string name="empty_history_subtitle">Completed downloads, uploads, and shared notes are recorded locally on this device.</string>
+    <string name="badge_sent">Sent</string>
+    <string name="badge_received">Received</string>
+
+    <!-- Nearby & Settings screen -->
+    <string name="section_nearby_devices">Nearby peers</string>
+    <string name="nearby_scanning">Scanning local network…</string>
+    <string name="nearby_idle">Tap scan to find Smart Share LAN peers</string>
+    <string name="nearby_empty_title">No peers found yet</string>
+    <string name="nearby_empty_subtitle">Open Smart Share LAN on another Android device on the same Wi-Fi to discover it automatically.</string>
+    <string name="action_scan">Scan</string>
+    <string name="action_stop_scan">Stop</string>
+    <string name="action_open_portal">Open</string>
+
+    <string name="section_settings">Server settings</string>
+    <string name="setting_device_name">Device name</string>
+    <string name="setting_port">Server port</string>
+    <string name="setting_pin_protection">Require 4-digit PIN</string>
+    <string name="setting_pin_protection_desc">Ask browser visitors for a PIN before viewing or uploading</string>
+    <string name="setting_pin_code">Access PIN</string>
+    <string name="setting_auto_start">Auto-start server on launch</string>
+    <string name="setting_keep_screen_on">Keep screen awake while live</string>
+    <string name="setting_theme">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="setting_clear_history">Clear transfer history</string>
+    <string name="setting_clear_history_desc">Remove local log entries without deleting saved files</string>
+    <string name="setting_version_label">Version %1$s (%2$d)</string>
+
+    <!-- Feedback messages -->
+    <string name="msg_url_copied">Server URL copied</string>
+    <string name="msg_note_copied">Note copied to clipboard</string>
+    <string name="msg_note_saved">Note shared on LAN</string>
+    <string name="msg_files_added">Added %1$d item(s) to queue</string>
+    <string name="msg_file_saved_downloads">Saved to Downloads/%1$s</string>
+    <string name="msg_save_failed">Could not save file</string>
+    <string name="msg_open_failed">No app found to open this file</string>
+    <string name="msg_history_cleared">Transfer history cleared</string>
+    <string name="msg_settings_saved">Server settings updated</string>
+    <string name="msg_port_fallback">Port %1$d busy, switched to %2$d</string>
+    <string name="msg_invalid_pin">Enter a 4-digit PIN</string>
+    <string name="msg_invalid_port">Port must be between 1024 and 65535</string>
+    <string name="msg_new_file_received">Received %1$s</string>
+    <string name="msg_new_note_received">New note from LAN</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_server_toggle">Toggle LAN server</string>
+    <string name="cd_qr_code">QR code pointing to local share server URL</string>
+    <string name="cd_copy_url">Copy server URL</string>
+    <string name="cd_share_url">Share server link</string>
+    <string name="cd_remove_file">Remove from shared queue</string>
+    <string name="cd_file_type_icon">File type icon</string>
+    <string name="cd_copy_note">Copy note text</string>
+    <string name="cd_delete_note">Delete note</string>
+    <string name="cd_network_banner">Local area network sharing visualization</string>
+    <string name="cd_refresh_network">Refresh network address</string>
+    <string name="cd_pin_visibility">Toggle PIN visibility</string>
+</resources>

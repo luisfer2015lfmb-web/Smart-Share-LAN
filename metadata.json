@@ -1,0 +1,6 @@
+{
+  "name": "Smart Share LAN",
+  "description": "Fast local Wi-Fi file sharing, streaming media gallery, QR browser portal, LAN clipboard notes, and nearby device discovery with no cloud required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
